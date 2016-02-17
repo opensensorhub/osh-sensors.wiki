@@ -15,6 +15,8 @@ Reference to one or more command services allowing to send commands to the senso
 
 #### Generic Measurement Service
 
+Use one such service per sensor output. The service is composed of one or more "Generic Measurement Characteristics", one for each member of the output measurement record.
+
 ##### Generic Measurement Characteristic
 
 Reuse existing descriptors (already defined by Bluetooth SIG):
@@ -30,3 +32,7 @@ Define new descriptors:
 | Label              | string        | Human readable label |
 | Definition Code    | int32         | Code is defined in registry and maps to a full URI |
 | Unit of Measure    | string        | UCUM Code |
+
+
+##### Generic Vector Measurement Characteristic
+
