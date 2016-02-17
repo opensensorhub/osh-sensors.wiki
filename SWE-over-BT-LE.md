@@ -1,19 +1,24 @@
-### Proposed service structure to exchange SWE metadata and data streams to/from BT LE devices using the GATT protocol
+Proposed service structure to exchange SWE metadata and data streams to/from BT LE devices using the GATT protocol
 
-#### Sensor Information Service
+## Sensor Information Service
 
 This service allows access to sensor level metadata defined by the OGC SensorML standard. It extends the [Device Information Service](https://developer.bluetooth.org/gatt/services/Pages/ServiceViewer.aspx?u=org.bluetooth.service.device_information.xml) and adds the following characteristics:
 
-* Measurement Service Handle(s): Reference to one or more measurement services associated to this sensor
+**Measurement Service Handle(s)**
 
-* Command Service Handle(s): Reference to one or more command services allowing to send commands to the sensor
+Reference to one or more measurement services associated to this sensor
+
+**Command Service Handle(s)**
+
+Reference to one or more command services allowing to send commands to the sensor
 
 
-#### Generic Measurement Service
+
+## Generic Measurement Service
 
 Use one instance of this service per sensor output. Each instance is composed of one or more "Generic Measurement Characteristics", one for each member of the output measurement record.
 
-##### Generic Measurement Characteristic
+**Generic Measurement Characteristic**
 
 Reuse existing descriptors (already defined by Bluetooth SIG):
 * Characteristic User Description
